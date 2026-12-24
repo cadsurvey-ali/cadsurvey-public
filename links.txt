@@ -7,9 +7,9 @@
 #          Example (GitHub):  https://raw.githubusercontent.com/<user>/cadsurvey-tools/main/links.txt
 source = https://raw.githubusercontent.com/cadsurvey-ali/cadsurvey-public/main/links.txt
 
-latest   = 2.6.0
+latest   = 2.7.0
 plans    = https://cadsurvey-ali.github.io/cadsurvey-public/plans.html
-download = https://github.com/cadsurvey-ali/cadsurvey-public/releases/download/v2.6.0/CadSurveyTools_2.6.0_Setup.exe
+download = https://github.com/cadsurvey-ali/cadsurvey-public/releases/download/v2.7.0/CadSurveyTools_2.7.0_Setup.exe
 channel  = https://www.youtube.com/@Eng.alicadsurvey
 # OWNER: YouTube playlist link
 playlist = https://www.youtube.com/playlist?list=PLG_EUgyWk9Eo
@@ -24,7 +24,7 @@ pay.zaincash.qr  = pay_zaincash.png
 pay.zaincash     = Scan the QR code with the Zain Cash app.
 pay.qi           =
 pay.other        = Outside Iraq: Western Union (see the plans page for the steps).
-contact.whatsapp = 9647821010363
+contact.whatsapp =
 # wu.name = the receiver name for Western Union (the sender must write it EXACTLY like this)
 wu.name = Ali Dakhil
 
